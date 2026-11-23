@@ -1,8 +1,8 @@
 # Title: philzippy/blocklists/spam
 #
 # This hosts file is a merged collection of hosts from a reverse dns lookup
-# Date: Sunday December 15 2026 17:42:00 UTC
-# Number of unique domains: 6654
+# Date: Sunday November 23 2026 01:15:00 UTC
+# Number of unique domains: 6669
 # Fetch the latest version of this file: https://raw.githubusercontent.com/philzippy/Blocklists/master/spam
 # Project home page: https://github.com/philzippy/Blocklists# Title: philzippy/blocklists/
 ||10xbusinesstraining.com^
@@ -176,6 +176,7 @@
 ||ahgcy.com^
 ||ahmineb.site^
 ||ahxclflvfmahtjx.com^
+||aiak.com^
 ||aidsolutionpro.com^
 ||aiontributeltd.com^
 ||aiou.edu.pk^
@@ -371,6 +372,7 @@
 ||appscareer.com^
 ||appsportsbook.com^
 ||appssaj.com^
+||appupward.com^
 ||appwikis.com^
 ||appyglobe.com^
 ||appypath.com^
@@ -881,6 +883,8 @@
 ||canlawny.com^
 ||cannacoffeecompany.com^
 ||canvashopedrain.blog^
+||capcut.com^
+||capcutapi.com^
 ||capitalgoodsmaker.co.uk^
 ||capitalvisionpath.com^
 ||capolicc.com^
@@ -986,6 +990,7 @@
 ||charitablecareers.com^
 ||charity-charities.com^
 ||charitysystemrecord.rest^
+||chartboost.com^
 ||chartbyte.world^
 ||charterschools.ae^
 ||chartswar.host^
@@ -1198,6 +1203,7 @@
 ||compositionofdustblown.net^
 ||compoundcopy.com^
 ||compsodi.com^
+||comscoreresearch.com^
 ||comunicacaopro.com^
 ||conalep.edu.mx^
 ||concernedpatriot.com^
@@ -1478,6 +1484,7 @@
 ||detecture.com^
 ||deutchdds.com^
 ||dev-prod05.conferdeploy.net^
+||deviceusagestudy.google^
 ||dewdrev.com^
 ||dfirstmail.com^
 ||dfxsolutions.com^
@@ -2532,6 +2539,7 @@
 ||grg17geblergasse.at^
 ||gridyna.com^
 ||griswoldforcolorado.org^
+||grok.com^
 ||grotelec.com^
 ||groupe-djehiche.com^
 ||groupomedimed.com^
@@ -3364,6 +3372,7 @@
 ||lbsg.net^
 ||lcenterprises.com^
 ||leaderpaypal.com^
+||leadfit.com^
 ||leadingthedigitaltransformationeu.eu^
 ||leadplaza.it^
 ||leadpublicschools.org^
@@ -3707,6 +3716,7 @@
 ||medcoonsult.com^
 ||medcope.com^
 ||media.campaigner.com^
+||mediago.io^
 ||mediapartnerscorp.com^
 ||mediate2solutions.com^
 ||medic-load.com^
@@ -4029,6 +4039,7 @@
 ||nesholth.com^
 ||nestcrestdreammoon.eu^
 ||netcardsgame.com^
+||netease.com^
 ||netflixsubs.com^
 ||neticla.com^
 ||netonstr.com^
@@ -4263,6 +4274,7 @@
 ||onlddiket.com^
 ||online-educationpro.com^
 ||online.de^
+||onlineadspost.com^
 ||onlineahmad.com^
 ||onlinebookride.com^
 ||onlinecare01.com^
@@ -4979,6 +4991,7 @@
 ||ruaysi.com^
 ||rubberartstamps.com^
 ||rubichons.com^
+||rumble.com^
 ||runnamer.com^
 ||runninginthemoon.com^
 ||runsignup.com^
@@ -5246,6 +5259,7 @@
 ||simplybusinhalxess.co.uk^
 ||simplybusinq9bwess.co.uk^
 ||simplyloom.com^
+||simplysfs.com^
 ||simpsonscarborough.com^
 ||sina.com^
 ||singhgastro.com^
@@ -5610,6 +5624,7 @@
 ||symread.com^
 ||synterlo.com^
 ||syntyle.com^
+||systemix.cc^
 ||sysuzhong.com^
 ||szkolyzdzkielce.pl^
 ||t-mobile.com^
@@ -6345,7 +6360,6 @@
 ||wadoapp.com^
 ||waffarli.com^
 ||wageveld.nl^
-||wageworks.com^
 ||wagwith.com^
 ||wahatmoraby.com^
 ||waince.com^
@@ -6390,6 +6404,7 @@
 ||web-view.net^
 ||web.de^
 ||webanzwers.com^
+||webbonline.homes^
 ||webcam-montagne.com^
 ||webdisk.tpaction.com^
 ||webdisk.tpusa.com^
@@ -6659,4 +6674,3 @@
 ||zyanime.com^
 ||zynga.com^
 ||zzy.guru^
-||systemix.cc^
