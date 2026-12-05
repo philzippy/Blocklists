@@ -1,8 +1,8 @@
 # Title: philzippy/blocklists/spam
 #
 # This hosts file is a merged collection of hosts from a reverse dns lookup
-# Date: Sunday November 29 2026 14:00:00 UTC
-# Number of unique domains: 6683
+# Date: Sunday December 05 2026 18:52:00 UTC
+# Number of unique domains: 6694
 # Fetch the latest version of this file: https://raw.githubusercontent.com/philzippy/Blocklists/master/spam
 # Project home page: https://github.com/philzippy/Blocklists# Title: philzippy/blocklists/
 ||10xbusinesstraining.com^
@@ -946,6 +946,7 @@
 ||cedar-bringer.com^
 ||cefet-rj.br^
 ||ceffgame.com^
+||celanguage.com^
 ||celeritystaff.pro^
 ||celestialobjectsvisible.com^
 ||celides.com^
@@ -1049,6 +1050,7 @@
 ||cityofproduct.com^
 ||cityteleconference.com^
 ||citytofield.com^
+||civisanalytics.com^
 ||ciwideyhotel.com^
 ||cjminori.com^
 ||ckcdnassets.com^
@@ -1307,6 +1309,7 @@
 ||creekcompany.com^
 ||crennrecipes.com^
 ||crescentsch.com^
+||crexi.com^
 ||cribz.it^
 ||crisisoffers.com^
 ||crisisoffers.info^
@@ -1320,6 +1323,7 @@
 ||crowdisunbelievable.com^
 ||crudefirsthanddough.de^
 ||crusafont.cat^
+||cryptoname.com^
 ||cs-nakgilekawankitetohbg.com^
 ||csacolombo.edu.lk^
 ||cscprintportal.com^
@@ -1431,6 +1435,7 @@
 ||dealzcahnge.net^
 ||dealzcahnge.org^
 ||deanoandco.com^
+||deansouthern.com^
 ||debombsk.com^
 ||debra.org^
 ||debtfreeslonn.com^
@@ -1471,6 +1476,7 @@
 ||dency.site^
 ||dendriv.com^
 ||denniertersimonerslenties.life^
+||dentl.com^
 ||departures.com^
 ||dependautomotive.net.au^
 ||depictionjointworks.com^
@@ -2415,6 +2421,7 @@
 ||globalwarmingmessurement.net^
 ||globdr.com^
 ||globespecials.com^
+||globewindows.com^
 ||glogicia.com^
 ||glossgenius.com^
 ||glowmooncalmtree.de^
@@ -3770,6 +3777,7 @@
 ||michellemolinabeauty.com^
 ||microlensingevents.com^
 ||microscopicsinglecelled.org^
+||microsoftonline.com^
 ||microstockssecrets.com^
 ||mielec.pl^
 ||mielwa.com^
@@ -4512,6 +4520,7 @@
 ||phreesia.net^
 ||phyundab.com^
 ||pias.autos^
+||picnikrestaurants.com^
 ||picsyste.com^
 ||pictureofthedayfeature.net^
 ||pictureunlimited.com^
@@ -6419,7 +6428,9 @@
 ||web.de^
 ||webanzwers.com^
 ||webbonline.homes^
+||webbonline.xyz^
 ||webcam-montagne.com^
+||webclients.com^
 ||webdisk.tpaction.com^
 ||webdisk.tpusa.com^
 ||webengineonline.com^
